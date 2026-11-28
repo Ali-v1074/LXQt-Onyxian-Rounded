@@ -650,10 +650,10 @@ LXQtFancyMenuWindow {
     border-radius: 17px;
     margin: 4px 6px;
     padding: 0 5px;
-    min-width: 190px;
-    max-width: 190px;
-    min-height: 32px;
-    max-height: 32px;
+    min-width: 200px;
+    max-width: 200px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 /* RTL-specific styles */

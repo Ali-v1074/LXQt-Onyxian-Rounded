@@ -65,7 +65,7 @@ If you decide not to use the theme's `panel.conf` file and keep your own setting
 <details>
 <summary>Wing Menu</summary>
 
-<img width="709" height="755" alt="2" src="https://github.com/user-attachments/assets/9a733f84-4faf-4f51-b1ed-610cdab6fe7d" />
+<img width="721" height="772" alt="2" src="https://github.com/user-attachments/assets/96db387d-b6e5-4683-b344-9d1ba4de1b3e" />
 
 </details>
 

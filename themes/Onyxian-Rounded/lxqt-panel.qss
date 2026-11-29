@@ -650,8 +650,8 @@ LXQtFancyMenuWindow {
     border-radius: 17px;
     margin: 4px 6px;
     padding: 0 5px;
-    min-width: 200px;
-    max-width: 200px;
+    min-width: 190px;
+    max-width: 190px;
     min-height: 33px;
     max-height: 33px;
 }
@@ -731,8 +731,13 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 4px;
-    padding: 5px 7px;
+    margin: 4px 0;
+    padding: 0;
+    min-width: 35px;
+    max-width: 35px;
+    min-height: 33px;
+    max-height: 33px;
+    qproperty-iconSize: 21px;
 }
 
 #WingMenuPlugin QToolButton:hover {

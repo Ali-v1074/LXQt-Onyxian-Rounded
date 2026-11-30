@@ -420,7 +420,7 @@ LXQtFancyMenuWindow {
 }
 
 #FancyMenu QListView:focus {
-    outline: transparent;
+    outline: 0;
 }
 
 #FancyMenu QLineEdit {
@@ -536,7 +536,7 @@ LXQtFancyMenuWindow {
 }
 
 #MainMenu QListView:focus {
-    outline: transparent;
+    outline: 0;
 }
 
 #MainMenu QLineEdit {
@@ -628,7 +628,7 @@ LXQtFancyMenuWindow {
 }
 
 #WingMenuPlugin QListView:focus {
-    outline: transparent;
+    outline: 0;
 }
 
 #WingMenuPlugin QLineEdit {
@@ -823,7 +823,7 @@ VolumePopup[layoutDirection="1"] QPushButton {
 }
 
 VolumePopup QPushButton:focus {
-    outline: transparent;
+    outline: 0;
 }
 
 VolumePopup QPushButton:hover,
@@ -1111,19 +1111,38 @@ LXQtPanel[position="Right"] #ColorPickerColorButton {
 }
 
 /* ---------- Calendar Widget ---------- */
-QCalendarWidget QAbstractItemView:enabled {
-    color: #dedede;
-    background: #202020;
-    border: 1px solid #393939;
-    border-top: none;
-    selection-color: #ffffff;
-    selection-background-color: #4285f4;
-}
-
 QCalendarWidget QWidget {
     background: #202020;
     border: 1px solid #393939;
     alternate-background-color: #2a2a2a;
+}
+
+QCalendarWidget QTableView:focus {
+    outline: 0;
+}
+
+QCalendarWidget QTableView::item:hover {
+    color: #ffffff;
+    background: #484848;
+    border: 0;
+}
+
+QCalendarWidget QTableView::item:selected {
+    color: #ffffff;
+    background: #5e5e5e;
+    border: 0;
+}
+
+QCalendarWidget QTableView::item:selected:hover {
+    color: #ffffff;
+    background: #707070;
+    border: 0;
+}
+
+QCalendarWidget QAbstractItemView:enabled {
+    color: #dedede;
+    background: #202020;
+    border: 0px solid #393939;
 }
 
 QCalendarWidget #qt_calendar_monthbutton::menu-indicator {

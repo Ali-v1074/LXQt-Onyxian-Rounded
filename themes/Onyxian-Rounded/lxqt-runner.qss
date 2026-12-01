@@ -16,20 +16,28 @@ QToolButton::menu-indicator {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 4px 6px;
+    margin: 4px 5px;
     padding: 7px 8px;
     qproperty-iconSize: 16px;
     qproperty-icon: url(/assets/navigation/window-close.svg);
+    min-width: 18px;
+    max-width: 18px;
+    min-height: 19px;
+    max-height: 19px;
 }
 
 #actionButton {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 4px 6px;
-    padding: 7px 9px;
+    margin: 4px 5px;
+    padding: 7px 8px;
     qproperty-iconSize: 16px;
     qproperty-icon: url(/assets/navigation/go-down.svg);
+    min-width: 19px;
+    max-width: 19px;
+    min-height: 19px;
+    max-height: 19px;
 }
 
 #closeButton:hover,
@@ -51,7 +59,7 @@ QToolButton::menu-indicator {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 2px;
+    margin: 2px 2px 2px 0;
     padding: 6px 8px;
     selection-color: #ffffff;
     selection-background-color: #5a5a5a;

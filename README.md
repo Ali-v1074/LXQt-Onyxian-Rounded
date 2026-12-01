@@ -72,7 +72,7 @@ If you decide not to use the theme's `panel.conf` file and keep your own setting
 <details>
 <summary>LXQt Runner</summary>
 
-<img width="532" height="478" alt="3" src="https://github.com/user-attachments/assets/976a4de4-873e-4f54-be88-cca8357b643d" />
+<img width="552" height="498" alt="3" src="https://github.com/user-attachments/assets/4aef8f4e-5729-4ea4-8ba9-08033989d97b" />
 
 </details>
 

@@ -488,8 +488,12 @@ LXQtFancyMenuWindow {
     border: 1px solid #393939;
     border-radius: 17px;
     margin: 4px;
-    padding: 3px 4px 3px 5px;
-    qproperty-iconSize: 26px;
+    padding: 5px;
+    qproperty-iconSize: 25px;
+    min-width: 25px;
+    max-width: 25px;
+    min-height: 23px;
+    max-height: 23px;
 }
 
 #FancyMenu QToolButton:hover {
@@ -1198,6 +1202,36 @@ QCalendarWidget QSpinBox::down-button {
 
 QCalendarWidget QSpinBox::down-arrow {
     image: url(/assets/navigation/minus.svg);
+}
+
+/* ---------- Keyboard State Indicator ---------- */
+#KbIndicator QToolButton {
+    color: #dedede;
+    background: #2a2a2a;
+    border: 1px solid #393939;
+    border-radius: 17px;
+    margin: 5px;
+    padding: 4px 3px;
+}
+
+#KbIndicator QToolButton:hover {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+#KbIndicator QToolButton:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
+}
+
+#KbIndicator > QLabel:disabled {
+    color: #585858;
+}
+
+#KbIndicator > QLabel:enabled {
+    color: #ffffff;
 }
 
 /* ---------- Show Desktop ---------- */

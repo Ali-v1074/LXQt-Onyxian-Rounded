@@ -51,6 +51,7 @@ LXQtPanelPlugin > QToolButton {
     border-radius: 17px;
     margin: 5px;
     padding: 7px 5px;
+    font-size: 11pt;
 }
 
 Plugin > QToolButton:hover,
@@ -96,6 +97,7 @@ LXQtPanel[position="Right"] LXQtPanelPlugin > QToolButton {
     border-radius: 17px;
     margin: 5px;
     padding: 4px 7px;
+    font-size: 11pt;
 }
 
 /* ---------- Spacer ---------- */
@@ -141,7 +143,11 @@ LXQtPanel[position="Right"] #DesktopSwitch {
     border: 0;
     border-radius: 16px;
     margin: 0;
-    padding: 0 7px;
+    padding: 0;
+    min-width: 34px;
+    max-width: 34px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 #DesktopSwitch QToolButton:hover,
@@ -203,7 +209,11 @@ LXQtPanel[position="Right"] #DesktopSwitch QToolButton {
     border: 0;
     border-radius: 16px;
     margin: 0;
-    padding: 5px 0;
+    padding: 0;
+    min-width: 33px;
+    max-width: 33px;
+    min-height: 32px;
+    max-height: 32px;
 }
 
 /* ---------- Quick Launch ---------- */
@@ -346,9 +356,11 @@ QMenu QToolButton {
     background: #161616;
     border: 1px solid #393939;
     border-radius: 10px;
-    margin: 8px 14px;
-    padding: 8px;
+    margin: 7px 14px;
+    padding: 7px 0;
     font-weight: bold;
+    min-height: 21px;
+    max-height: 21px;
 }
 
 QMenu::separator {
@@ -363,8 +375,10 @@ QMenu::item {
     border: 1px solid #393939;
     border-radius: 16px;
     margin: 5px 14px;
-    padding: 5px;
+    padding: 0 5px;
     font-size: 13px;
+    min-height: 30px;
+    max-height: 30px;
 }
 
 QMenu::item:selected {
@@ -428,8 +442,10 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 10px 7px;
+    margin: 10px 7px 7px 7px;
     padding: 6px 8px;
+    min-height: 22px;
+    max-height: 22px;
     selection-color: #ffffff;
     selection-background-color: #5a5a5a;
     qproperty-clearButtonEnabled: false;
@@ -488,12 +504,12 @@ LXQtFancyMenuWindow {
     border: 1px solid #393939;
     border-radius: 17px;
     margin: 4px;
-    padding: 5px;
+    padding: 0;
     qproperty-iconSize: 25px;
-    min-width: 25px;
-    max-width: 25px;
-    min-height: 23px;
-    max-height: 23px;
+    min-width: 35px;
+    max-width: 35px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 #FancyMenu QToolButton:hover {
@@ -548,8 +564,10 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 10px 16px;
-    padding: 5px 7px;
+    margin: 6px 16px;
+    padding: 6px 7px;
+    min-height: 20px;
+    max-height: 20px;
     selection-color: #ffffff;
     selection-background-color: #5a5a5a;
     qproperty-clearButtonEnabled: false;
@@ -640,11 +658,13 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 4px 6px;
-    padding: 7px;
+    margin: 3px 6px;
+    padding: 6px 7px;
     selection-color: #ffffff;
     selection-background-color: #5a5a5a;
     qproperty-clearButtonEnabled: false;
+    min-height: 24px;
+    max-height: 24px;
 }
 
 #WingMenuPlugin #CategoryButton {
@@ -708,6 +728,9 @@ LXQtFancyMenuWindow {
     border-radius: 17px;
     margin: 4px 6px;
     padding: 7px;
+    min-width: 268px;
+    min-height: 492px;
+    max-height: 492px;
 }
 
 #WingMenuPlugin ApplicationsView::item {
@@ -803,6 +826,10 @@ VolumePopup QPushButton#MixerLink {
     border: 1px solid #393939;
     border-radius: 17px;
     margin: 3px 0 0 0;
+    padding: 0;
+    min-width: 50px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 VolumePopup QPushButton {
@@ -950,7 +977,11 @@ VolumePopup[layoutDirection="1"] QSlider::add-page:horizontal {
     border: 1px solid #393939;
     border-radius: 17px;
     margin: 5px;
-    padding: 5px;
+    padding: 0;
+    min-width: 33px;
+    max-width: 33px;
+    min-height: 32px;
+    max-height: 32px;
 }
 
 #Backlight QToolButton:hover {
@@ -1083,8 +1114,10 @@ LXQtPanel[position="Right"] #ColorPickerColorButton {
     border: 1px solid #393939;
     border-radius: 17px;
     margin: 5px;
-    padding: 7px;
+    padding: 0 6px;
     font-size: 13px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 #WorldClockContent:hover {
@@ -1093,64 +1126,77 @@ LXQtPanel[position="Right"] #ColorPickerColorButton {
     border: 1px solid #7c7c7c;
 }
 
-#WorldClock QToolButton {
-    color: #dedede;
-    background: #2a2a2a;
-    border: 1px solid #393939;
-    border-radius: 16px;
-    margin: 4px 6px;
-    padding: 3px 7px;
-}
-
-#WorldClock QToolButton:hover {
-    color: #ffffff;
-    background: #3d3d3d;
-    border: 1px solid #7c7c7c;
-}
-
-#WorldClock QToolButton:pressed {
-    color: #dedede;
-    background: #303030;
-    border: 1px solid #4a4a4a;
-}
-
 /* ---------- Calendar Widget ---------- */
+QCalendarWidget {
+    qproperty-minimumSize: 380px 210px;
+}
+
 QCalendarWidget QWidget {
     background: #202020;
     border: 1px solid #393939;
     alternate-background-color: #2a2a2a;
 }
 
-QCalendarWidget QTableView:focus {
-    outline: 0;
-}
-
-QCalendarWidget QTableView::item:hover {
-    color: #ffffff;
-    background: #484848;
-    border: 0;
-}
-
-QCalendarWidget QTableView::item:selected {
-    color: #ffffff;
-    background: #5e5e5e;
-    border: 0;
-}
-
-QCalendarWidget QTableView::item:selected:hover {
-    color: #ffffff;
-    background: #707070;
-    border: 0;
-}
-
-QCalendarWidget QAbstractItemView:enabled {
-    color: #dedede;
-    background: #202020;
-    border: 0px solid #393939;
-}
-
 QCalendarWidget #qt_calendar_monthbutton::menu-indicator {
     image: none;
+}
+
+QCalendarWidget QToolButton#qt_calendar_monthbutton,
+QCalendarWidget QToolButton#qt_calendar_yearbutton {
+    color: #dedede;
+    background: #2a2a2a;
+    border: 1px solid #393939;
+    border-radius: 16px;
+    margin: 4px 6px;
+    padding: 0 7px;
+    min-height: 30px;
+    max-height: 30px;
+}
+
+QCalendarWidget QToolButton#qt_calendar_monthbutton:hover,
+QCalendarWidget QToolButton#qt_calendar_yearbutton:hover {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+QCalendarWidget QToolButton#qt_calendar_monthbutton:open {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+QCalendarWidget QToolButton#qt_calendar_yearbutton:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
+}
+
+QCalendarWidget QToolButton#qt_calendar_nextmonth,
+QCalendarWidget QToolButton#qt_calendar_prevmonth {
+    background: #2a2a2a;
+    border: 1px solid #393939;
+    border-radius: 16px;
+    margin: 4px 5px;
+    padding: 0;
+    min-width: 32px;
+    max-width: 32px;
+    min-height: 30px;
+    max-height: 30px;
+}
+
+QCalendarWidget QToolButton#qt_calendar_nextmonth:hover,
+QCalendarWidget QToolButton#qt_calendar_prevmonth:hover {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+QCalendarWidget QToolButton#qt_calendar_nextmonth:pressed,
+QCalendarWidget QToolButton#qt_calendar_prevmonth:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
 }
 
 QCalendarWidget #qt_calendar_nextmonth {
@@ -1171,6 +1217,7 @@ QCalendarWidget[layoutDirection="1"] #qt_calendar_prevmonth {
 }
 
 QCalendarWidget QSpinBox {
+    color: #dedede;
     background: transparent;
     border: 1px solid #393939;
     border-radius: 16px;
@@ -1202,6 +1249,35 @@ QCalendarWidget QSpinBox::down-button {
 
 QCalendarWidget QSpinBox::down-arrow {
     image: url(/assets/navigation/minus.svg);
+}
+
+QCalendarWidget QTableView:focus {
+    outline: 0;
+}
+
+QCalendarWidget QTableView::item:hover {
+    color: #ffffff;
+    background: #484848;
+    border: 0;
+}
+
+QCalendarWidget QTableView::item:selected {
+    color: #ffffff;
+    background: #5e5e5e;
+    border: 0;
+}
+
+QCalendarWidget QTableView::item:selected:hover {
+    color: #ffffff;
+    background: #707070;
+    border: 0;
+}
+
+QCalendarWidget QAbstractItemView:enabled {
+    color: #dedede;
+    background: #202020;
+    border: 1px solid #393939;
+    border-top: 0;
 }
 
 /* ---------- Keyboard State Indicator ---------- */

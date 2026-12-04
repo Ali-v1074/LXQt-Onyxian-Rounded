@@ -59,8 +59,10 @@ QMenu::item {
     border: 1px solid #393939;
     border-radius: 16px;
     margin: 5px 14px;
-    padding: 5px;
+    padding: 0 5px;
     font-size: 13px;
+    min-height: 30px;
+    max-height: 30px;
 }
 
 QMenu::item:selected {

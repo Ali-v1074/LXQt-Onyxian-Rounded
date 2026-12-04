@@ -22,7 +22,7 @@ Move the `panel.conf` file to:
 If you decide not to use the theme's `panel.conf` file and keep your own settings, please ensure the following:
 
 - **Panel Size:** Set the panel size to at least **63px**, regardless of its position (**top, bottom, left, or right**).
-- **Icon Size:** Set the panel icon size to **22px or 24px**, depending on your preference.
+- **Icon Size:** Set the panel icon size to **22px**.
 
 > **Note:** Setting the panel size or icon size below the recommended values may cause the panel to appear compressed. Additionally, if you change the panel orientation from horizontal (top or bottom) to vertical (left or right), or vice versa, restart `lxqt-panel` for the theme to display correctly. You can restart it using `lxqt-qdbus restart panel` or through **Session Settings**.
 
@@ -37,17 +37,17 @@ If you decide not to use the theme's `panel.conf` file and keep your own setting
 
 * **Kvantum Engine:** Specifically required.
   > **Note:** Make sure the following settings are configured in **Kvantum Manager**:
-  > * Set **Layout spacing** and **Layout margin** to **3px** or **4px**.
-  > * It is recommended to set **Tooltip delay** to **1000 ms** or **1500 ms**.
+  > * Set **Layout spacing** and **Layout margin** to **4px**.
+  > * It is recommended to set **Tooltip delay** to **1000 ms**.
   > 
   > <details>
   > <summary>View Kvantum Settings Screenshot</summary>
   > 
-  > <img width="841" height="915" alt="image" src="https://github.com/user-attachments/assets/ca9ac24f-76d6-4754-93d9-809ae2bf2ac4" />
+  > <img width="860" height="953" alt="image" src="https://github.com/user-attachments/assets/80c9f0c7-c9ce-4df3-89c1-94109ee0fa66" />
   > 
   > </details>
 
-* **Font:** Make sure **Noto Sans** is selected in the LXQt Appearance settings (`lxqt-config-appearance`).
+* **Font:** Make sure `Noto Sans` is selected in the LXQt Appearance settings (`lxqt-config-appearance`).
 
 * **Wallpaper:** A solid black wallpaper is required to ensure the panel border is clearly visible. You can use the default wallpaper bundled with the theme.
 

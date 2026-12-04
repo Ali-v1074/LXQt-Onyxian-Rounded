@@ -729,8 +729,6 @@ LXQtFancyMenuWindow {
     margin: 4px 6px;
     padding: 7px;
     min-width: 268px;
-    min-height: 492px;
-    max-height: 492px;
 }
 
 #WingMenuPlugin ApplicationsView::item {

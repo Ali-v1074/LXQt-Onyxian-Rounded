@@ -62,7 +62,7 @@ To ensure the theme displays properly, please configure your panel with the foll
 <details>
 <summary>Wing Menu</summary>
 
-<img width="702" height="761" alt="2" src="https://github.com/user-attachments/assets/524adc22-4506-4039-8af9-dc6b8ed45c10" />
+<img width="689" height="715" alt="2" src="https://github.com/user-attachments/assets/2099eeb0-098d-4439-97d6-22247ba9b230" />
 
 </details>
 

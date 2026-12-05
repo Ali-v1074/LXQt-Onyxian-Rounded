@@ -8,18 +8,15 @@
 
 Move the `themes` and `palettes` folders to the following path: `~/.local/share/lxqt/`
 
-### 2. Configure the Panel (Optional Step)
-Move the `panel.conf` file to:
-`~/.config/lxqt/`
-
-### 3. Enable the Theme
+### 2. Enable the Theme
 * Enable the theme using `lxqt-config-appearance`.
 * Restart `lxqt-panel` using the command `lxqt-qdbus restart panel` or from the Session Settings.
+
 ---
 
 ### Panel Configuration Guidelines
 
-If you decide not to use the theme's `panel.conf` file and keep your own settings, please ensure the following:
+To ensure the theme displays properly, please configure your panel with the following settings:
 
 - **Panel Size:** Set the panel size to at least **63px**, regardless of its position (**top, bottom, left, or right**).
 - **Icon Size:** Set the panel icon size to **22px**.

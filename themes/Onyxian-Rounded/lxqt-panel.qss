@@ -272,6 +272,7 @@ LXQtPanel[position="Left"] #QuickLaunch QToolButton,
 LXQtPanel[position="Right"] #QuickLaunch QToolButton {
     background: transparent;
     border: none;
+    border-radius: 16px;
     margin: 0;
     padding: 5px 0 4px 0;
 }
@@ -682,8 +683,12 @@ LXQtFancyMenuWindow {
 
 /* RTL-specific styles */
 #WingMenuPlugin[layoutDirection="1"] #CategoryButton {
-    padding: 5px 6px;
-    padding-left: 29px;
+    margin: 4px 6px;
+    padding: 0 5px;
+    min-width: 190px;
+    max-width: 190px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 #WingMenuPlugin #CategoryButton:checked {

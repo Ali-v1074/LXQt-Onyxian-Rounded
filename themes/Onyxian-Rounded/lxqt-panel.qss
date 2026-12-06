@@ -240,7 +240,11 @@ LXQtPanel[position="Right"] #QuickLaunch {
     border: none;
     border-radius: 16px;
     margin: 0;
-    padding: 0 5px 0 6px;
+    padding: 0;
+    min-width: 34px;
+    max-width: 34px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
 #QuickLaunch QToolButton:hover,
@@ -262,19 +266,9 @@ LXQtPanel[position="Left"] #QuickLaunchPlaceHolder,
 LXQtPanel[position="Right"] #QuickLaunchPlaceHolder {
     color: #dedede;
     background: transparent;
-    border: 1px solid transparent;
     margin: 5px;
     padding: 0;
     font-size: 11px;
-}
-
-LXQtPanel[position="Left"] #QuickLaunch QToolButton,
-LXQtPanel[position="Right"] #QuickLaunch QToolButton {
-    background: transparent;
-    border: none;
-    border-radius: 16px;
-    margin: 0;
-    padding: 5px 0 4px 0;
 }
 
 /* ---------- Task Bar ---------- */
@@ -535,7 +529,7 @@ LXQtFancyMenuWindow {
     border: 0;
     border-radius: 3px;
     margin: 1px;
-    min-height: 40px;
+    min-height: 60px;
 }
 
 #FancyMenu QScrollBar::handle:vertical:hover {
@@ -618,7 +612,7 @@ LXQtFancyMenuWindow {
     border: 0;
     border-radius: 3px;
     margin: 1px;
-    min-height: 40px;
+    min-height: 60px;
 }
 
 #MainMenu QScrollBar::handle:vertical:hover {
@@ -673,16 +667,6 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 4px 6px;
-    padding: 0 5px;
-    min-width: 190px;
-    max-width: 190px;
-    min-height: 33px;
-    max-height: 33px;
-}
-
-/* RTL-specific styles */
-#WingMenuPlugin[layoutDirection="1"] #CategoryButton {
     margin: 4px 6px;
     padding: 0 5px;
     min-width: 190px;
@@ -792,7 +776,7 @@ LXQtFancyMenuWindow {
     border: 0;
     border-radius: 3px;
     margin: 1px;
-    min-height: 40px;
+    min-height: 60px;
 }
 
 #WingMenuPlugin QScrollBar::handle:vertical:hover {
@@ -1030,25 +1014,43 @@ VolumePopup[layoutDirection="1"] QSlider::add-page:horizontal {
 }
 
 #LXQtMountPopup > MenuDiskItem {
-    padding: 11px 6px;
+    padding: 4px;
 }
 
-#LXQtMountPopup > MenuDiskItem > QToolButton {
+#LXQtMountPopup #DiskButton {
     color: #dedede;
-    background: #2a2a2a;
-    border: 1px solid #393939;
+    background: #202020;
+    border: 1px solid transparent;
     border-radius: 17px;
-    margin: 0 5px;
-    padding: 7px;
+    margin: 0;
+    padding: 0 2px;
+    min-width: 50px;
+    min-height: 33px;
+    max-height: 33px;
 }
 
-#LXQtMountPopup > MenuDiskItem > QToolButton:hover {
+#LXQtMountPopup #EjectButton {
+    color: #dedede;
+    background: #202020;
+    border: 1px solid transparent;
+    border-radius: 17px;
+    margin: 0;
+    padding: 0;
+    min-width: 33px;
+    max-width: 33px;
+    min-height: 33px;
+    max-height: 33px;
+}
+
+#LXQtMountPopup #DiskButton:hover,
+#LXQtMountPopup #EjectButton:hover {
     color: #ffffff;
     background: #3d3d3d;
     border: 1px solid #7c7c7c;
 }
 
-#LXQtMountPopup > MenuDiskItem > QToolButton:pressed {
+#LXQtMountPopup #DiskButton:pressed,
+#LXQtMountPopup #EjectButton:pressed {
     color: #dedede;
     background: #303030;
     border: 1px solid #4a4a4a;

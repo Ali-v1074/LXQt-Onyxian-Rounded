@@ -1,9 +1,9 @@
 [Palette]
 base_color=#202020
-highlight_color=#4285f4
-highlighted_text_color=#white
-link_color=#0057AE
-link_visited_color=#E040FB
+highlight_color=#838383
+highlighted_text_color=#0a0a0a
+link_color=#6ea8fe
+link_visited_color=#8e7cc3
 text_color=#dedede
 tooltip_base_color=#202020
 tooltip_text_color=#dedede

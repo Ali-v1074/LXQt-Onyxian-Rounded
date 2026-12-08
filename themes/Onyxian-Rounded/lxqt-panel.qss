@@ -41,10 +41,10 @@ LXQtPanelPlugin {
     qproperty-moveMarkerColor: #b8a000;
 }
 
-Plugin > QToolButton,
-Plugin > QWidget > QToolButton,
-Plugin > QWidget > QToolButton > QWidget > QToolButton,
-LXQtPanelPlugin > QToolButton {
+LXQtPanel Plugin > QToolButton,
+LXQtPanel Plugin > QWidget > QToolButton,
+LXQtPanel Plugin > QWidget > QToolButton > QWidget > QToolButton,
+LXQtPanel LXQtPanelPlugin > QToolButton {
     color: #dedede;
     background: #2a2a2a;
     border: 1px solid #393939;
@@ -54,35 +54,6 @@ LXQtPanelPlugin > QToolButton {
     font-size: 11pt;
 }
 
-Plugin > QToolButton:hover,
-Plugin > QWidget > QToolButton:hover,
-LXQtPanelPlugin > QToolButton:hover,
-LXQtPanel[position="Left"] Plugin > QToolButton:hover,
-LXQtPanel[position="Left"] Plugin > QWidget > QToolButton:hover,
-LXQtPanel[position="Left"] LXQtPanelPlugin > QToolButton:hover,
-LXQtPanel[position="Right"] Plugin > QToolButton:hover,
-LXQtPanel[position="Right"] Plugin > QWidget > QToolButton:hover,
-LXQtPanel[position="Right"] LXQtPanelPlugin > QToolButton:hover {
-    color: #ffffff;
-    background: #3d3d3d;
-    border: 1px solid #7c7c7c;
-}
-
-Plugin > QToolButton:pressed,
-Plugin > QWidget > QToolButton:pressed,
-LXQtPanelPlugin > QToolButton:pressed,
-LXQtPanel[position="Left"] Plugin > QToolButton:pressed,
-LXQtPanel[position="Left"] Plugin > QWidget > QToolButton:pressed,
-LXQtPanel[position="Left"] LXQtPanelPlugin > QToolButton:pressed,
-LXQtPanel[position="Right"] Plugin > QToolButton:pressed,
-LXQtPanel[position="Right"] Plugin > QWidget > QToolButton:pressed,
-LXQtPanel[position="Right"] LXQtPanelPlugin > QToolButton:pressed {
-    color: #dedede;
-    background: #303030;
-    border: 1px solid #4a4a4a;
-}
-
-/* General Plugins Settings - Vertical Panel (Left/Right): different margin/padding only */
 LXQtPanel[position="Left"] Plugin > QToolButton,
 LXQtPanel[position="Left"] Plugin > QWidget > QToolButton,
 LXQtPanel[position="Left"] Plugin > QWidget > QToolButton > QWidget > QToolButton,
@@ -91,13 +62,23 @@ LXQtPanel[position="Right"] Plugin > QToolButton,
 LXQtPanel[position="Right"] Plugin > QWidget > QToolButton,
 LXQtPanel[position="Right"] Plugin > QWidget > QToolButton > QWidget > QToolButton,
 LXQtPanel[position="Right"] LXQtPanelPlugin > QToolButton {
-    color: #dedede;
-    background: #2a2a2a;
-    border: 1px solid #393939;
-    border-radius: 17px;
-    margin: 5px;
     padding: 4px 7px;
-    font-size: 11pt;
+}
+
+LXQtPanel Plugin > QToolButton:hover,
+LXQtPanel Plugin > QWidget > QToolButton:hover,
+LXQtPanel LXQtPanelPlugin > QToolButton:hover {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+LXQtPanel Plugin > QToolButton:pressed,
+LXQtPanel Plugin > QWidget > QToolButton:pressed,
+LXQtPanel LXQtPanelPlugin > QToolButton:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
 }
 
 /* ---------- Spacer ---------- */
@@ -126,9 +107,7 @@ LXQtPanel[position="Right"] LXQtPanelPlugin > QToolButton {
 }
 
 /* ---------- Desktop Switch ---------- */
-#DesktopSwitch,
-LXQtPanel[position="Left"] #DesktopSwitch,
-LXQtPanel[position="Right"] #DesktopSwitch {
+LXQtPanel #DesktopSwitch {
     color: #dedede;
     background: #202020;
     border: 1px solid #393939;
@@ -137,7 +116,8 @@ LXQtPanel[position="Right"] #DesktopSwitch {
     padding: 0;
 }
 
-#DesktopSwitch QToolButton {
+LXQtPanel[position="Top"] #DesktopSwitch QToolButton,
+LXQtPanel[position="Bottom"] #DesktopSwitch QToolButton {
     color: #dedede;
     background: transparent;
     border: 0;
@@ -146,62 +126,8 @@ LXQtPanel[position="Right"] #DesktopSwitch {
     padding: 0;
     min-width: 34px;
     max-width: 34px;
-    min-height: 33px;
-    max-height: 33px;
 }
 
-#DesktopSwitch QToolButton:hover,
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton:hover,
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton:hover {
-    color: #ffffff;
-    background: #3d3d3d;
-    border: 1px solid #7c7c7c;
-}
-
-#DesktopSwitch QToolButton:pressed,
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton:pressed,
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton:pressed {
-    color: #dedede;
-    background: #303030;
-    border: 1px solid #4a4a4a;
-}
-
-#DesktopSwitch QToolButton:on,
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton:on,
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton:on {
-    color: #ffffff;
-    background: #5e5e5e;
-    border: 1px solid #929292;
-}
-
-#DesktopSwitch QToolButton:hover:on,
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton:hover:on,
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton:hover:on {
-    color: #ffffff;
-    background: #707070;
-    border: 1px solid #b4b4b4;
-}
-
-#DesktopSwitch QToolButton:on:pressed,
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton:on:pressed,
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton:on:pressed {
-    color: #dedede;
-    background: #505050;
-    border: 1px solid #7c7c7c;
-}
-
-#DesktopSwitch QToolButton[urgent="true"],
-#DesktopSwitch QToolButton:on[urgent="true"],
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton[urgent="true"],
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton[urgent="true"],
-LXQtPanel[position="Left"] #DesktopSwitch QToolButton:on[urgent="true"],
-LXQtPanel[position="Right"] #DesktopSwitch QToolButton:on[urgent="true"] {
-    color: #FFB4B4;
-    background: #5a2828;
-    border: 1px solid #8b3a3a;
-}
-
-/* Desktop Switch - Vertical Panel (Left/Right): different margin/padding only */
 LXQtPanel[position="Left"] #DesktopSwitch QToolButton,
 LXQtPanel[position="Right"] #DesktopSwitch QToolButton {
     color: #dedede;
@@ -210,14 +136,49 @@ LXQtPanel[position="Right"] #DesktopSwitch QToolButton {
     border-radius: 16px;
     margin: 0;
     padding: 0;
-    min-width: 33px;
-    max-width: 33px;
     min-height: 32px;
     max-height: 32px;
 }
 
+LXQtPanel #DesktopSwitch QToolButton:hover {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+LXQtPanel #DesktopSwitch QToolButton:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
+}
+
+LXQtPanel #DesktopSwitch QToolButton:on {
+    color: #ffffff;
+    background: #5e5e5e;
+    border: 1px solid #929292;
+}
+
+LXQtPanel #DesktopSwitch QToolButton:hover:on {
+    color: #ffffff;
+    background: #707070;
+    border: 1px solid #b4b4b4;
+}
+
+LXQtPanel #DesktopSwitch QToolButton:on:pressed {
+    color: #dedede;
+    background: #505050;
+    border: 1px solid #7c7c7c;
+}
+
+LXQtPanel #DesktopSwitch QToolButton[urgent="true"],
+LXQtPanel #DesktopSwitch QToolButton:on[urgent="true"] {
+    color: #FFB4B4;
+    background: #5a2828;
+    border: 1px solid #8b3a3a;
+}
+
 /* ---------- Quick Launch ---------- */
-#QuickLaunchPlaceHolder {
+LXQtPanel #QuickLaunchPlaceHolder {
     color: #dedede;
     background: transparent;
     margin: 5px;
@@ -225,9 +186,12 @@ LXQtPanel[position="Right"] #DesktopSwitch QToolButton {
     font-size: 11px;
 }
 
-#QuickLaunch,
-LXQtPanel[position="Left"] #QuickLaunch,
-LXQtPanel[position="Right"] #QuickLaunch {
+LXQtPanel[position="Left"] #QuickLaunchPlaceHolder,
+LXQtPanel[position="Right"] #QuickLaunchPlaceHolder {
+    padding: 0;
+}
+
+LXQtPanel #QuickLaunch {
     background: #202020;
     border: 1px solid #393939;
     border-radius: 17px;
@@ -235,7 +199,8 @@ LXQtPanel[position="Right"] #QuickLaunch {
     padding: 0;
 }
 
-#QuickLaunch QToolButton {
+LXQtPanel[position="Top"] #QuickLaunch QToolButton,
+LXQtPanel[position="Bottom"] #QuickLaunch QToolButton {
     background: transparent;
     border: none;
     border-radius: 16px;
@@ -243,32 +208,27 @@ LXQtPanel[position="Right"] #QuickLaunch {
     padding: 0;
     min-width: 34px;
     max-width: 34px;
+}
+
+LXQtPanel[position="Left"] #QuickLaunch QToolButton,
+LXQtPanel[position="Right"] #QuickLaunch QToolButton {
+    background: transparent;
+    border: none;
+    border-radius: 16px;
+    margin: 0;
+    padding: 0;
     min-height: 33px;
     max-height: 33px;
 }
 
-#QuickLaunch QToolButton:hover,
-LXQtPanel[position="Left"] #QuickLaunch QToolButton:hover,
-LXQtPanel[position="Right"] #QuickLaunch QToolButton:hover {
+LXQtPanel #QuickLaunch QToolButton:hover {
     background: #3d3d3d;
     border: 1px solid #7c7c7c;
 }
 
-#QuickLaunch QToolButton:pressed,
-LXQtPanel[position="Left"] #QuickLaunch QToolButton:pressed,
-LXQtPanel[position="Right"] #QuickLaunch QToolButton:pressed {
+LXQtPanel #QuickLaunch QToolButton:pressed {
     background: #303030;
     border: 1px solid #4a4a4a;
-}
-
-/* Quick Launch - Vertical Panel (Left/Right): different margin/padding only */
-LXQtPanel[position="Left"] #QuickLaunchPlaceHolder,
-LXQtPanel[position="Right"] #QuickLaunchPlaceHolder {
-    color: #dedede;
-    background: transparent;
-    margin: 5px;
-    padding: 0;
-    font-size: 11px;
 }
 
 /* ---------- Task Bar ---------- */
@@ -1062,9 +1022,7 @@ VolumePopup[layoutDirection="1"] QSlider::add-page:horizontal {
 }
 
 /* ---------- Color Picker ---------- */
-#ColorPickerPlugin,
-LXQtPanel[position="Left"] #ColorPickerPlugin,
-LXQtPanel[position="Right"] #ColorPickerPlugin {
+LXQtPanel #ColorPickerPlugin {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
@@ -1072,8 +1030,8 @@ LXQtPanel[position="Right"] #ColorPickerPlugin {
     padding: 0;
 }
 
-#ColorPickerPickerButton,
-#ColorPickerColorButton {
+LXQtPanel #ColorPickerPickerButton,
+LXQtPanel #ColorPickerColorButton {
     background: transparent;
     border: none;
     border-radius: 16px;
@@ -1081,35 +1039,23 @@ LXQtPanel[position="Right"] #ColorPickerPlugin {
     padding: 0 5px;
 }
 
-#ColorPickerPickerButton:hover,
-#ColorPickerColorButton:hover,
-LXQtPanel[position="Left"] #ColorPickerPickerButton:hover,
-LXQtPanel[position="Left"] #ColorPickerColorButton:hover,
-LXQtPanel[position="Right"] #ColorPickerPickerButton:hover,
-LXQtPanel[position="Right"] #ColorPickerColorButton:hover {
-    background: #3d3d3d;
-    border: 1px solid #7c7c7c;
-}
-
-#ColorPickerPickerButton:pressed,
-#ColorPickerColorButton:pressed,
-LXQtPanel[position="Left"] #ColorPickerPickerButton:pressed,
-LXQtPanel[position="Left"] #ColorPickerColorButton:pressed,
-LXQtPanel[position="Right"] #ColorPickerPickerButton:pressed,
-LXQtPanel[position="Right"] #ColorPickerColorButton:pressed {
-    background: #303030;
-    border: 1px solid #4a4a4a;
-}
-
-/* Color Picker - Vertical Panel (Left/Right): different margin/padding only */
 LXQtPanel[position="Left"] #ColorPickerPickerButton,
 LXQtPanel[position="Left"] #ColorPickerColorButton,
 LXQtPanel[position="Right"] #ColorPickerPickerButton,
 LXQtPanel[position="Right"] #ColorPickerColorButton {
-    background: transparent;
-    border: none;
-    margin: 0;
     padding: 4px 0;
+}
+
+LXQtPanel #ColorPickerPickerButton:hover,
+LXQtPanel #ColorPickerColorButton:hover {
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+LXQtPanel #ColorPickerPickerButton:pressed,
+LXQtPanel #ColorPickerColorButton:pressed {
+    background: #303030;
+    border: 1px solid #4a4a4a;
 }
 
 /* ---------- World Clock ---------- */

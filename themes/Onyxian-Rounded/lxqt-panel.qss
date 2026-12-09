@@ -96,13 +96,11 @@ LXQtPanel LXQtPanelPlugin > QToolButton:pressed {
 
 #Spacer[orientation="horizontal"] {
     background-repeat: repeat-y;
-    background-position: center center;
     margin: 6px 0;
 }
 
 #Spacer[orientation="vertical"] {
     background-repeat: repeat-x;
-    background-position: center center;
     margin: 0 6px;
 }
 
@@ -116,26 +114,23 @@ LXQtPanel #DesktopSwitch {
     padding: 0;
 }
 
-LXQtPanel[position="Top"] #DesktopSwitch QToolButton,
-LXQtPanel[position="Bottom"] #DesktopSwitch QToolButton {
+LXQtPanel #DesktopSwitch QToolButton {
     color: #dedede;
     background: transparent;
     border: 0;
     border-radius: 16px;
     margin: 0;
     padding: 0;
+}
+
+LXQtPanel[position="Top"] #DesktopSwitch QToolButton,
+LXQtPanel[position="Bottom"] #DesktopSwitch QToolButton {
     min-width: 34px;
     max-width: 34px;
 }
 
 LXQtPanel[position="Left"] #DesktopSwitch QToolButton,
 LXQtPanel[position="Right"] #DesktopSwitch QToolButton {
-    color: #dedede;
-    background: transparent;
-    border: 0;
-    border-radius: 16px;
-    margin: 0;
-    padding: 0;
     min-height: 32px;
     max-height: 32px;
 }
@@ -199,24 +194,22 @@ LXQtPanel #QuickLaunch {
     padding: 0;
 }
 
-LXQtPanel[position="Top"] #QuickLaunch QToolButton,
-LXQtPanel[position="Bottom"] #QuickLaunch QToolButton {
+LXQtPanel #QuickLaunch QToolButton {
     background: transparent;
     border: none;
     border-radius: 16px;
     margin: 0;
     padding: 0;
+}
+
+LXQtPanel[position="Top"] #QuickLaunch QToolButton,
+LXQtPanel[position="Bottom"] #QuickLaunch QToolButton {
     min-width: 34px;
     max-width: 34px;
 }
 
 LXQtPanel[position="Left"] #QuickLaunch QToolButton,
 LXQtPanel[position="Right"] #QuickLaunch QToolButton {
-    background: transparent;
-    border: none;
-    border-radius: 16px;
-    margin: 0;
-    padding: 0;
     min-height: 33px;
     max-height: 33px;
 }
@@ -767,18 +760,6 @@ VolumePopup QScrollArea {
     margin: 0 5px 1px 5px;
 }
 
-VolumePopup QPushButton#MixerLink {
-    color: #dedede;
-    background: #2a2a2a;
-    border: 1px solid #393939;
-    border-radius: 17px;
-    margin: 3px 0 0 0;
-    padding: 0;
-    min-width: 50px;
-    min-height: 33px;
-    max-height: 33px;
-}
-
 VolumePopup QPushButton {
     color: #dedede;
     background: #2a2a2a;
@@ -789,53 +770,48 @@ VolumePopup QPushButton {
     qproperty-iconSize: 21px;
 }
 
+VolumePopup QPushButton#MixerLink {
+    margin: 3px 0 0 0;
+    padding: 0;
+    min-width: 50px;
+    min-height: 33px;
+    max-height: 33px;
+}
+
 /* RTL-specific styles */
 VolumePopup[layoutDirection="1"] QPushButton {
-    color: #dedede;
-    background: #2a2a2a;
-    border: 1px solid #393939;
-    border-radius: 17px;
     margin: 0 0 4px 0;
-    padding: 6px 5px;
-    qproperty-iconSize: 21px;
 }
 
 VolumePopup QPushButton:focus {
     outline: 0;
 }
 
-VolumePopup QPushButton:hover,
-VolumePopup[layoutDirection="1"] QPushButton:hover,
-VolumePopup QPushButton#MixerLink:hover {
+VolumePopup QPushButton:hover {
     color: #ffffff;
     background: #3d3d3d;
     border: 1px solid #7c7c7c;
 }
 
-VolumePopup QPushButton:pressed,
-VolumePopup[layoutDirection="1"] QPushButton:pressed,
-VolumePopup QPushButton#MixerLink:pressed {
+VolumePopup QPushButton:pressed {
     color: #dedede;
     background: #303030;
     border: 1px solid #4a4a4a;
 }
 
-VolumePopup QPushButton:on,
-VolumePopup[layoutDirection="1"] QPushButton:on {
+VolumePopup QPushButton:on {
     color: #ffffff;
     background: #555555;
     border: 1px solid #838383;
 }
 
-VolumePopup QPushButton:hover:on,
-VolumePopup[layoutDirection="1"] QPushButton:hover:on {
+VolumePopup QPushButton:hover:on {
     color: #ffffff;
     background: #656565;
     border: 1px solid #a2a2a2;
 }
 
-VolumePopup QPushButton:on:pressed,
-VolumePopup[layoutDirection="1"] QPushButton:on:pressed {
+VolumePopup QPushButton:on:pressed {
     color: #dedede;
     background: #484848;
     border: 1px solid #6a6a6a;
@@ -1105,12 +1081,7 @@ QCalendarWidget QToolButton#qt_calendar_yearbutton {
 }
 
 QCalendarWidget QToolButton#qt_calendar_monthbutton:hover,
-QCalendarWidget QToolButton#qt_calendar_yearbutton:hover {
-    color: #ffffff;
-    background: #3d3d3d;
-    border: 1px solid #7c7c7c;
-}
-
+QCalendarWidget QToolButton#qt_calendar_yearbutton:hover,
 QCalendarWidget QToolButton#qt_calendar_monthbutton:open {
     color: #ffffff;
     background: #3d3d3d;
@@ -1173,6 +1144,7 @@ QCalendarWidget QSpinBox {
     border: 1px solid #393939;
     border-radius: 16px;
     margin: 4px;
+    padding: 3px 0;
     qproperty-alignment: AlignHCenter;
     selection-color: #ffffff;
     selection-background-color: #5a5a5a;

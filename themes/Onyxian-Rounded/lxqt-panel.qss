@@ -292,6 +292,7 @@ QMenu {
     border-radius: 20px;
     margin: 0;
     padding: 12px 3px;
+    menu-scrollable: 1;
 }
 
 QMenu::icon {
@@ -1174,6 +1175,13 @@ QCalendarWidget QSpinBox::down-arrow {
     image: url(/assets/navigation/minus.svg);
 }
 
+QCalendarWidget QAbstractItemView:enabled {
+    color: #dedede;
+    background: #202020;
+    border: 1px solid #393939;
+    border-top: 0;
+}
+
 QCalendarWidget QTableView:focus {
     outline: 0;
 }
@@ -1194,13 +1202,6 @@ QCalendarWidget QTableView::item:selected:hover {
     color: #ffffff;
     background: #707070;
     border: 0;
-}
-
-QCalendarWidget QAbstractItemView:enabled {
-    color: #dedede;
-    background: #202020;
-    border: 1px solid #393939;
-    border-top: 0;
 }
 
 /* ---------- Keyboard State Indicator ---------- */

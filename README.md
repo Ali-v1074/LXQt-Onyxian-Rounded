@@ -76,7 +76,7 @@ To ensure the theme displays properly, please configure your panel with the foll
 <details>
 <summary>Plugins</summary>
 
-<img width="390" height="562" alt="image" src="https://github.com/user-attachments/assets/b5637a63-4ced-4b04-b9b9-24314c8311de" />
+<img width="407" height="542" alt="4" src="https://github.com/user-attachments/assets/9adeb9fd-c263-478e-9c3f-13aae84f4ea2" />
 
 </details>
 

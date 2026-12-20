@@ -55,14 +55,21 @@ To ensure the theme displays properly, please configure your panel with the foll
 <details>
 <summary>LXQt Panel</summary>
 
-<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/57adf78b-6246-4184-9fb3-5dbc03fad3d3" />
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/5d4f3474-34b0-4682-ae68-795abc9aebec" />
+
+</details>
+
+<details>
+<summary>Fancy Menu</summary>
+
+<img width="631" height="714" alt="3" src="https://github.com/user-attachments/assets/e6cf6e2d-fa0c-471b-a887-e30731f7845c" />
 
 </details>
 
 <details>
 <summary>Wing Menu</summary>
 
-<img width="689" height="715" alt="2" src="https://github.com/user-attachments/assets/2099eeb0-098d-4439-97d6-22247ba9b230" />
+<img width="715" height="736" alt="4" src="https://github.com/user-attachments/assets/f285f50d-17cc-4cb7-9fd9-9d94550de580" />
 
 </details>
 

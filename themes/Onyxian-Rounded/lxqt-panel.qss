@@ -51,7 +51,6 @@ LXQtPanel LXQtPanelPlugin > QToolButton {
     border-radius: 17px;
     margin: 5px;
     padding: 7px 5px;
-    font-size: 11pt;
 }
 
 LXQtPanel[position="Left"] Plugin > QToolButton,

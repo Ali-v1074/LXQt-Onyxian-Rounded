@@ -405,8 +405,9 @@ LXQtFancyMenuWindow {
     border: 1px solid #393939;
     border-radius: 17px;
     margin: 0 7px;
-    padding: 6px 0 6px 3px;
+    padding: 6px 1px;
     icon-size: 21px;
+    min-width: 174px;
 }
 
 #FancyMenu #AppView {
@@ -417,6 +418,7 @@ LXQtFancyMenuWindow {
     margin-left: 8px;
     padding: 6px 3px;
     icon-size: 21px;
+    min-width: 273px;
 }
 
 #FancyMenu #CategoryView::item,

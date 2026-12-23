@@ -422,14 +422,22 @@ LXQtFancyMenuWindow {
     max-width: 273px;
 }
 
-#FancyMenu #CategoryView::item,
-#FancyMenu #AppView::item {
+#FancyMenu #CategoryView::item {
     color: #dedede;
     background: #202020;
     border: 1px solid transparent;
     border-radius: 10px;
     margin: 2px 6px;
     padding: 1px 3px;
+}
+
+#FancyMenu #AppView::item {
+    color: #dedede;
+    background: #202020;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    margin: 3px 6px;
+    padding: 3px 3px;
 }
 
 #FancyMenu #CategoryView::item:hover,
@@ -687,8 +695,8 @@ LXQtFancyMenuWindow {
     background: #202020;
     border: 1px solid transparent;
     border-radius: 10px;
-    margin: 4px 6px;
-    padding: 7px 5px;
+    margin: 3px 6px;
+    padding: 0 3px;
 }
 
 #WingMenuPlugin ApplicationsView::item:selected {
